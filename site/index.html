@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Self-TryOut — Latihan CBT & Flashcard Offline</title>
-<meta name="description" content="Self-TryOut: buat soal sendiri, latihan ujian CBT realistis (termasuk listening), dan hafalan flashcard SRS — 100% offline di Android.">
+<title>Self-TryOut — Offline CBT, Live TryOut &amp; SRS Flashcards</title>
+<meta name="description" content="Self-TryOut: platform latihan ujian CBT offline-first, Live TryOut serentak realtime, Bank Soal Publik, dan Flashcard SRS di Android.">
 <meta name="theme-color" content="#4F46E5">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
-<meta property="og:title" content="Self-TryOut — Latihan CBT & Flashcard Offline">
-<meta property="og:description" content="Buat soal, latihan CBT realistis, dan flashcard SRS. 100% offline.">
+<meta property="og:title" content="Self-TryOut — Offline CBT, Live TryOut &amp; SRS Flashcards">
+<meta property="og:description" content="Latihan CBT offline tanpa akun, Live TryOut serentak realtime, Bank Soal Publik, dan Flashcard SRS.">
 <meta property="og:image" content="https://selftryout.yukpay.com/assets/feature-graphic.png">
 <meta property="og:url" content="https://selftryout.yukpay.com/">
 <link rel="stylesheet" href="assets/style.css">
@@ -19,40 +19,239 @@
 <header class="wrap">
   <nav>
     <a class="brand" href="./"><img src="assets/logo.svg" alt="">Self-TryOut</a>
-    <div class="links"><a href="#fitur">Fitur</a><a href="privacy.html">Privasi</a></div>
+    <div class="nav-right">
+      <div class="links">
+        <a href="#fitur" data-i18n-id="Fitur" data-i18n-en="Features">Fitur</a>
+        <a href="#paket" data-i18n-id="Paket" data-i18n-en="Plans">Paket</a>
+        <a href="privacy.html" data-i18n-id="Privasi" data-i18n-en="Privacy">Privasi</a>
+        <a href="terms.html" data-i18n-id="Ketentuan" data-i18n-en="Terms">Ketentuan</a>
+      </div>
+      <div class="lang" role="tablist" aria-label="Language">
+        <button type="button" data-set="id" class="on">ID</button>
+        <button type="button" data-set="en">EN</button>
+      </div>
+    </div>
   </nav>
 </header>
 
 <main class="wrap">
-  <section class="hero">
-    <div>
-      <h1>Latihan ujian CBT <span>tanpa internet</span>, kapan saja.</h1>
-      <p>Buat paket soal sendiri, simulasikan ujian berbasis komputer lengkap dengan timer &amp; soal listening, lalu kuasai materi dengan flashcard pengulangan berjarak (SRS).</p>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.yukpay.selftryout">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2zm11 11.4 2.5 2.5-11 6.3 8.5-8.8zm3.6-3.6 2.8 1.6c.8.5.8 1.1 0 1.6l-2.8 1.6-2.7-2.6 2.7-2.2zM6.1 2l11 6.3-2.5 2.5L6.1 2z"/></svg>
-        Dapatkan di Google Play
-      </a>
-      <a class="btn alt" href="#fitur">Lihat fitur</a>
-    </div>
-    <div class="art"><img src="assets/logo.svg" alt="Logo Self-TryOut"></div>
-  </section>
+  <!-- ========================= INDONESIAN ========================= -->
+  <div data-l="id" class="on" lang="id">
+    <section class="hero">
+      <div>
+        <div class="pill">Offline-First &bull; Realtime Live TryOut</div>
+        <h1>Latihan CBT offline &amp; <span>Live TryOut serentak</span> dalam satu aplikasi.</h1>
+        <p>Buat paket soal sendiri untuk latihan offline tanpa internet dan tanpa akun, atau masuk opsional dengan Google untuk bergabung di Live TryOut realtime, menjelajahi Bank Soal Publik, dan menyinkronkan progres belajar lintas perangkat.</p>
+        <div class="actions">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.yukpay.selftryout">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2zm11 11.4 2.5 2.5-11 6.3 8.5-8.8zm3.6-3.6 2.8 1.6c.8.5.8 1.1 0 1.6l-2.8 1.6-2.7-2.6 2.7-2.2zM6.1 2l11 6.3-2.5 2.5L6.1 2z"/></svg>
+            Dapatkan di Google Play
+          </a>
+          <a class="btn alt" href="#fitur">Lihat fitur</a>
+        </div>
+      </div>
+      <div class="art"><img src="assets/logo.svg" alt="Logo Self-TryOut"></div>
+    </section>
 
-  <h2 class="sec" id="fitur">Semua yang kamu butuhkan untuk lulus</h2>
-  <section class="grid">
-    <div class="card"><div class="ic">📝</div><h3>Simulasi CBT Realistis</h3><p>Timer hitung mundur, auto-submit, tanda ragu-ragu, grid navigasi soal, dan pemulihan sesi jika aplikasi tertutup.</p></div>
-    <div class="card"><div class="ic">🎧</div><h3>Soal Listening</h3><p>Lampirkan audio dengan batas putar (1x, 2x, atau bebas) dan transkrip — cocok untuk latihan EPS-TOPIK, TOEFL, IELTS.</p></div>
-    <div class="card"><div class="ic">🧠</div><h3>Flashcard SRS</h3><p>Penjadwal hafalan pintar. Jawaban salah &amp; soal yang ditandai otomatis menjadi kartu ulangan.</p></div>
-    <div class="card"><div class="ic">∑</div><h3>Rumus Matematika &amp; Gambar</h3><p>Dukungan LaTeX, gambar pada soal, pilihan jawaban, dan pembahasan.</p></div>
-    <div class="card"><div class="ic">📊</div><h3>Analitik &amp; Pembahasan</h3><p>Grafik perkembangan skor, akurasi per topik, dan filter pembahasan (salah, kosong, ragu).</p></div>
-    <div class="card"><div class="ic">🔒</div><h3>100% Offline &amp; Privat</h3><p>Semua soal dan hasil tersimpan di perangkatmu. Impor/ekspor via CSV, Excel, atau paket .zip.</p></div>
-  </section>
+    <h2 class="sec" id="fitur">Dirancang untuk semua jenis latihan ujian</h2>
+    <p class="sec-sub">Cocok untuk latihan sekolah, kuliah, seleksi, sertifikasi, maupun pembelajaran mandiri — fleksibel untuk belajar sendiri atau mengadakan tryout bersama.</p>
+
+    <section class="grid">
+      <div class="card">
+        <div class="ic">📝</div>
+        <h3>Simulasi CBT Realistis</h3>
+        <p>Mendukung 5 tipe soal (Pilihan Ganda, Bobot per Opsi, Multi-Pilihan, Matriks Benar/Salah, Isian Singkat), subtes berurutan, aturan kelulusan fleksibel, timer per soal, dan pemulihan sesi otomatis.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⚡</div>
+        <h3>Live TryOut Serentak</h3>
+        <p>Ikuti atau selenggarakan ujian serentak realtime dengan hitungan mundur tersinkron, pemilihan jawaban instan tanpa jeda, papan peringkat langsung, serta arsip hasil dan pembahasan.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🌐</div>
+        <h3>Bank Soal Publik</h3>
+        <p>Temukan, unduh, dan bagikan paket soal lintas topik dengan pencarian cepat, sistem moderasi komunitas, serta proteksi hak pembuat konten (non-ekspor).</p>
+      </div>
+      <div class="card">
+        <div class="ic">🎧</div>
+        <h3>Listening, Gambar &amp; LaTeX</h3>
+        <p>Lampirkan audio per soal atau audio master dengan batas putar dan transkrip opsional, dukungan rumus matematika LaTeX, serta gambar pada soal, opsi, dan pembahasan.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🧠</div>
+        <h3>Flashcard SRS &amp; Analitik</h3>
+        <p>Penjadwal hafalan pengulangan berjarak (SRS), pembahasan lengkap, akurasi per topik, dan analitik kecepatan waktu per soal untuk menemukan titik lemah lebih cepat.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🔒</div>
+        <h3>Offline-First &amp; Cloud Sync</h3>
+        <p>Semua fitur latihan lokal bekerja penuh tanpa internet dan tanpa login. Masuk dengan Google kapan saja untuk fitur online dan sinkronisasi data belajar antar perangkat.</p>
+      </div>
+    </section>
+
+    <h2 class="sec" id="paket">Paket Fleksibel</h2>
+    <p class="sec-sub">Mulai gratis untuk latihan offline maupun ikut Live TryOut, atau tingkatkan melalui Google Play saat Anda membutuhkan analitik lanjutan dan penyelenggaraan Live.</p>
+
+    <section class="grid">
+      <div class="card">
+        <span class="tier-tag ok">Gratis</span>
+        <h3>Self-TryOut Free</h3>
+        <p>Semua dasar belajar tetap gratis tanpa paywall pada materi buatan Anda atau pembahasan sesi yang Anda ikuti.</p>
+        <ul>
+          <li>Buat soal, TryOut CBT offline &amp; Flashcard SRS tanpa batas</li>
+          <li>Pembahasan &amp; penguasaan topik penuh untuk ujian offline &amp; Live yang diikuti</li>
+          <li>Ikut Live TryOut serentak &amp; akses Bank Soal Publik</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tier-tag">Pelajar</span>
+        <h3>Self-TryOut Plus</h3>
+        <p>Dirancang untuk fokus belajar maksimal dan evaluasi kecepatan pengerjaan soal.</p>
+        <ul>
+          <li>Pengalaman Bebas Iklan sepenuhnya</li>
+          <li>Analitik Waktu &amp; Kecepatan per Soal (Offline &amp; Live)</li>
+          <li>Ulangi Soal Salah, Sinkron ke Flashcard, Ghost Retest Arsip Live &amp; Cloud Sync</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tier-tag">Penyelenggara</span>
+        <h3>Live Host Pro</h3>
+        <p>Untuk pengajar, mentor, komunitas, dan penyelenggara tryout serentak.</p>
+        <ul>
+          <li>Selenggarakan Live TryOut Serentak &amp; penjadwalan otomatis</li>
+          <li>Konsol Host realtime, inspeksi jawaban &amp; ekspor skor CSV</li>
+          <li>Mencakup seluruh manfaat Self-TryOut Plus &amp; Bebas Iklan</li>
+        </ul>
+      </div>
+    </section>
+    <p class="note-box">Harga lokal yang berlaku, mata uang, pajak, dan siklus penagihan ditampilkan langsung oleh Google Play Billing di dalam aplikasi sebelum pembelian dikonfirmasi.</p>
+  </div>
+
+  <!-- ========================= ENGLISH ========================= -->
+  <div data-l="en" lang="en">
+    <section class="hero">
+      <div>
+        <div class="pill">Offline-First &bull; Realtime Live TryOut</div>
+        <h1>Offline CBT practice &amp; <span>realtime Live TryOuts</span> in one app.</h1>
+        <p>Author your own exam packs for full offline practice with no account required, or optionally sign in with Google to join simultaneous Live TryOuts, browse the Public Question Bank, and sync your study progress across devices.</p>
+        <div class="actions">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.yukpay.selftryout">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2zm11 11.4 2.5 2.5-11 6.3 8.5-8.8zm3.6-3.6 2.8 1.6c.8.5.8 1.1 0 1.6l-2.8 1.6-2.7-2.6 2.7-2.2zM6.1 2l11 6.3-2.5 2.5L6.1 2z"/></svg>
+            Get it on Google Play
+          </a>
+          <a class="btn alt" href="#fitur-en">Explore features</a>
+        </div>
+      </div>
+      <div class="art"><img src="assets/logo.svg" alt="Self-TryOut Logo"></div>
+    </section>
+
+    <h2 class="sec" id="fitur-en">Built for every kind of exam preparation</h2>
+    <p class="sec-sub">Flexible for academic courses, certifications, entrance exams, and self-paced study — whether practicing solo offline or competing live together.</p>
+
+    <section class="grid">
+      <div class="card">
+        <div class="ic">📝</div>
+        <h3>Realistic CBT Simulations</h3>
+        <p>Supports 5 question types (Single Choice, Per-Option Weighted Scoring, Multi-Select, True/False Matrix, Short Answer), sequential timed subtests, flexible passing rules, per-question timers, and session recovery.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⚡</div>
+        <h3>Simultaneous Live TryOuts</h3>
+        <p>Join or host synced realtime exams with countdown lobbies, zero-lag optimistic answer selection, live leaderboards, and post-exam review archives.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🌐</div>
+        <h3>Public Question Bank</h3>
+        <p>Discover, download, and share question packs across topics with typo-tolerant search, community safety moderation, and creator non-export protection.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🎧</div>
+        <h3>Listening Audio, Images &amp; LaTeX</h3>
+        <p>Attach per-question or master listening audio with play limits and optional transcripts, full LaTeX math rendering, and rich images for stems, options, and explanations.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🧠</div>
+        <h3>SRS Flashcards &amp; Analytics</h3>
+        <p>Spaced Repetition flashcard scheduling, full answer explanations, topic mastery breakdowns, and per-question pace analytics to pinpoint slow or tricky topics.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🔒</div>
+        <h3>Offline-First &amp; Cloud Sync</h3>
+        <p>All core local study tools work completely offline without signing in. Sign in with Google anytime to unlock online community features and cross-device cloud sync.</p>
+      </div>
+    </section>
+
+    <h2 class="sec" id="paket-en">Flexible Plans</h2>
+    <p class="sec-sub">Start free for offline practice and joining Live TryOuts, or upgrade through Google Play whenever you want advanced analytics and live hosting tools.</p>
+
+    <section class="grid">
+      <div class="card">
+        <span class="tier-tag ok">Free</span>
+        <h3>Self-TryOut Free</h3>
+        <p>Your own content and review keys for exams you take are never paywalled.</p>
+        <ul>
+          <li>Unlimited local exams, offline CBT simulations &amp; SRS flashcards</li>
+          <li>Full explanations &amp; topic mastery for offline and participated live exams</li>
+          <li>Join realtime Live TryOuts &amp; access the Public Question Bank</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tier-tag">Learners</span>
+        <h3>Self-TryOut Plus</h3>
+        <p>Designed for distraction-free focus and deeper speed diagnostics.</p>
+        <ul>
+          <li>Completely Ad-Free experience</li>
+          <li>Per-Question Time &amp; Pace Analytics (Offline &amp; Live)</li>
+          <li>Mistake Drill, Flashcard Sync, Past Live Ghost Retests &amp; Cross-Device Cloud Sync</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tier-tag">Organizers</span>
+        <h3>Live Host Pro</h3>
+        <p>Built for teachers, tutors, study groups, and live exam hosts.</p>
+        <ul>
+          <li>Host simultaneous Realtime Live TryOuts &amp; automated scheduling</li>
+          <li>Live Host Console, participant answer inspector &amp; CSV score export</li>
+          <li>Includes all Self-TryOut Plus &amp; Ad-Free benefits</li>
+        </ul>
+      </div>
+    </section>
+    <p class="note-box">Exact localized pricing, currency, applicable taxes, and billing cycles are displayed dynamically by Google Play Billing inside the app prior to purchase confirmation.</p>
+  </div>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Self-TryOut · yukpay.com</span>
-    <span><a href="privacy.html">Kebijakan Privasi</a><a href="terms.html">Syarat &amp; Ketentuan</a><a href="mailto:support@yukpay.com">Kontak</a></span>
+    <span class="flinks">
+      <a href="privacy.html" data-i18n-id="Kebijakan Privasi" data-i18n-en="Privacy Policy">Kebijakan Privasi</a>
+      <a href="terms.html" data-i18n-id="Syarat &amp; Ketentuan" data-i18n-en="Terms of Service">Syarat &amp; Ketentuan</a>
+      <a href="delete-account.html" data-i18n-id="Hapus Akun" data-i18n-en="Delete Account">Hapus Akun</a>
+      <a href="mailto:support@yukpay.com" data-i18n-id="Kontak" data-i18n-en="Contact">Kontak</a>
+    </span>
   </div>
 </footer>
+<script>
+  const pick = l => {
+    document.querySelectorAll('[data-l]').forEach(e => e.classList.toggle('on', e.dataset.l === l));
+    document.querySelectorAll('[data-set]').forEach(b => b.classList.toggle('on', b.dataset.set === l));
+    document.querySelectorAll('[data-i18n-id]').forEach(a => {
+      a.textContent = l === 'en' ? a.dataset.i18nEn : a.dataset.i18nId;
+      if (a.getAttribute('href') === '#fitur' || a.getAttribute('href') === '#fitur-en') {
+        a.setAttribute('href', l === 'en' ? '#fitur-en' : '#fitur');
+      }
+      if (a.getAttribute('href') === '#paket' || a.getAttribute('href') === '#paket-en') {
+        a.setAttribute('href', l === 'en' ? '#paket-en' : '#paket');
+      }
+    });
+    document.documentElement.lang = l;
+  };
+  document.querySelectorAll('[data-set]').forEach(b => b.onclick = () => {
+    pick(b.dataset.set);
+    history.replaceState(null, '', '#' + b.dataset.set);
+  });
+  const h = location.hash.slice(1);
+  pick(h === 'en' || h === 'id' ? h : ((navigator.language || '').startsWith('id') ? 'id' : 'en'));
+</script>
 </body>
 </html>

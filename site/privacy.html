@@ -12,125 +12,242 @@
 <header class="wrap">
   <nav>
     <a class="brand" href="./"><img src="assets/logo.svg" alt="">Self-TryOut</a>
-    <div class="links"><a href="./">Beranda</a></div>
+    <div class="links">
+      <a href="./">Beranda</a>
+      <a href="terms.html">Ketentuan</a>
+      <a href="delete-account.html">Hapus Akun</a>
+    </div>
   </nav>
 </header>
 
 <main class="doc">
-  <div class="lang" role="tablist">
-    <button data-set="id" class="on">Bahasa Indonesia</button>
-    <button data-set="en">English</button>
+  <div class="lang" role="tablist" aria-label="Language">
+    <button type="button" data-set="id" class="on">Bahasa Indonesia</button>
+    <button type="button" data-set="en">English</button>
   </div>
 
   <!-- ========================= INDONESIAN ========================= -->
   <article data-l="id" class="on" lang="id">
     <h1>Kebijakan Privasi</h1>
-    <p class="meta">Aplikasi: Self-TryOut (com.yukpay.selftryout) · Berlaku sejak: 2 November 2026</p>
+    <p class="meta">Aplikasi: Self-TryOut (<code>com.yukpay.selftryout</code>) · Pengembang: yukpay.com · Berlaku sejak: 24 Desember 2026</p>
 
-    <p>Kebijakan ini menjelaskan bagaimana aplikasi <strong>Self-TryOut</strong> ("aplikasi", "kami"), yang dikembangkan oleh yukpay.com, menangani informasi saat kamu menggunakannya.</p>
+    <p>Kebijakan Privasi ini menjelaskan bagaimana <strong>Self-TryOut</strong> ("aplikasi", "kami") mengumpulkan, menggunakan, menyimpan, dan melindungi informasi Anda saat menggunakan aplikasi di Android, Windows, dan Linux, baik dalam mode offline maupun fitur online opsional (Bank Soal Publik, Live TryOut Serentak, Cloud Sync Lintas Perangkat, dan Langganan Google Play).</p>
 
-    <h2>1. Ringkasan</h2>
+    <h2>1. Ringkasan Mode Hybrid (Offline &amp; Cloud)</h2>
     <ul>
-      <li>Self-TryOut adalah aplikasi <strong>offline</strong>. Kami <strong>tidak</strong> meminta akun, nama, email, atau nomor telepon.</li>
-      <li>Semua soal, jawaban, skor, flashcard, gambar, dan audio yang kamu buat atau impor <strong>hanya disimpan di perangkatmu</strong> dan tidak pernah dikirim ke server kami.</li>
-      <li>Aplikasi menampilkan iklan melalui <strong>Google AdMob</strong>, yang dapat mengumpulkan data tertentu seperti dijelaskan di bawah.</li>
+      <li><strong>Mode Offline (Tamu):</strong> Anda dapat menggunakan fitur inti — membuat paket soal lokal, mengerjakan tryout CBT offline, dan belajar Flashcard SRS — <strong>tanpa membuat akun atau masuk Google</strong>. Data lokal tersebut hanya tersimpan di perangkat Anda.</li>
+      <li><strong>Mode Online (Opsional dengan Google Sign-In):</strong> Jika Anda memilih masuk dengan akun Google untuk mengakses Bank Soal Publik, mengikuti atau menyelenggarakan Live TryOut Serentak, menyinkronkan data belajar (Cloud Sync), atau menyinkronkan status langganan, kami memproses data akun dan aktivitas belajar online sebagaimana dijelaskan di bawah.</li>
+      <li><strong>Kami tidak pernah menjual data pribadi Anda</strong> kepada pihak ketiga.</li>
     </ul>
 
-    <h2>2. Data yang tersimpan di perangkat</h2>
-    <p>Data belajarmu (paket soal, riwayat ujian, progres flashcard, media) disimpan di penyimpanan khusus aplikasi di perangkatmu. Kami tidak memiliki akses ke data ini. Data akan terhapus jika kamu menghapus aplikasi atau membersihkan datanya, jadi gunakan fitur <em>Backup Semua Data</em> untuk menyimpan salinan.</p>
-    <p>Saat kamu memilih file (gambar, audio, CSV, Excel, atau .zip) atau membagikan file ekspor, aplikasi hanya mengakses file yang kamu pilih secara langsung melalui pemilih file sistem Android.</p>
+    <h2>2. Data yang Dikumpulkan &amp; Tujuannya</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Kategori Data</th><th>Rincian Data</th><th>Tujuan Penggunaan</th></tr>
+        <tr>
+          <td><strong>Data Akun (Opsional)</strong></td>
+          <td>ID Google (<code>sub</code>), alamat email, nama tampilan, dan URL foto profil publik dari Google Sign-In.</td>
+          <td>Autentikasi akun, menampilkan nama/avatar pembuat soal &amp; peserta Live TryOut, moderasi akun, dan penautan hak langganan.</td>
+        </tr>
+        <tr>
+          <td><strong>Konten Pengguna (UGC)</strong></td>
+          <td>Paket soal, pembahasan, kategori, tag, serta file gambar (JPG/PNG/WEBP) dan audio (MP3/M4A/OGG/AAC) yang Anda unggah secara sadar ke Bank Soal Publik atau Live Room.</td>
+          <td>Menyimpan, memvalidasi keamanan &amp; batasan ukuran/format media, menampilkan soal ke komunitas, dan memproses moderasi konten.</td>
+        </tr>
+        <tr>
+          <td><strong>Aktivitas Live TryOut</strong></td>
+          <td>Pilihan jawaban, skor, peringkat, durasi pengerjaan, waktu per soal, serta hitungan perpindahan layar/aplikasi (<code>tab_switch_count</code>) selama ujian live berlangsung.</td>
+          <td>Penilaian otomatis, papan peringkat realtime, arsip hasil &amp; pembahasan, analitik untuk Host, serta pencegahan kecurangan ujian.</td>
+        </tr>
+        <tr>
+          <td><strong>Cloud Sync Pribadi (Plus / Host Pro)</strong></td>
+          <td>Kategori, paket soal buatan lokal beserta gambar/audio pendukung, riwayat nilai tryout offline, bookmark, dan progres Flashcard SRS yang Anda pilih untuk disinkronkan.</td>
+          <td>Menyinkronkan data belajar pribadi secara otomatis antar perangkat Android, Windows, dan Linux yang masuk ke akun Google Anda.</td>
+        </tr>
+        <tr>
+          <td><strong>Pembelian &amp; Langganan</strong></td>
+          <td>SKU produk, token pembelian Google Play, ID pesanan, status perpanjangan, dan masa berlaku langganan. Kami <strong>tidak pernah</strong> menerima atau menyimpan nomor kartu kredit/rekening bank Anda.</td>
+          <td>Verifikasi pembelian di server melalui Google Play Developer API, aktivasi manfaat Bebas Iklan / Plus / Host Pro, dan penanganan pembaruan otomatis (RTDN).</td>
+        </tr>
+        <tr>
+          <td><strong>Moderasi &amp; Keamanan</strong></td>
+          <td>Laporan penyalahgunaan konten (alasan &amp; catatan), daftar pengguna yang Anda blokir, serta log kuota unggah media 24 jam.</td>
+          <td>Menjaga keamanan komunitas (auto-hide otomatis pada laporan berulang), penegakan pedoman komunitas, dan pencegahan spam/penyalahgunaan penyimpanan.</td>
+        </tr>
+        <tr>
+          <td><strong>Iklan &amp; Diagnostik (Pengguna Gratis)</strong></td>
+          <td>ID Iklan perangkat (Advertising ID), alamat IP / perkiraan lokasi wilayah, informasi perangkat, dan interaksi iklan melalui Google AdMob.</td>
+          <td>Menayangkan dan mengukur iklan serta mencegah penipuan iklan (termasuk verifikasi iklan berhadiah). Tidak digunakan saat status Bebas Iklan aktif.</td>
+        </tr>
+        <tr>
+          <td><strong>Log Keandalan Server</strong></td>
+          <td>Log error teknis dan metrik kinerja permintaan API (tanpa menjual data ke pihak ketiga).</td>
+          <td>Mendeteksi gangguan layanan, memperbaiki bug, dan menjaga keamanan server dari penyalahgunaan.</td>
+        </tr>
+      </table>
+    </div>
 
-    <h2>3. Iklan (Google AdMob)</h2>
-    <p>Untuk mendukung pengembangan secara gratis, aplikasi menampilkan iklan banner dan iklan layar penuh dari Google AdMob. Google dapat mengumpulkan dan memproses:</p>
-    <table>
-      <tr><th>Data</th><th>Tujuan</th></tr>
-      <tr><td>ID Iklan perangkat (Advertising ID)</td><td>Menampilkan &amp; mengukur iklan, mencegah penipuan</td></tr>
-      <tr><td>Alamat IP &amp; perkiraan lokasi</td><td>Penayangan iklan yang relevan per wilayah</td></tr>
-      <tr><td>Informasi perangkat &amp; interaksi dengan iklan</td><td>Analitik iklan, diagnostik, pencegahan penipuan</td></tr>
-    </table>
-    <p>Data ini diproses oleh Google sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a> dan <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cara Google menggunakan data dari aplikasi partner</a>. Data dikirim secara terenkripsi (HTTPS).</p>
-    <p><strong>Pilihanmu:</strong> Di wilayah yang mewajibkannya (misalnya EEA/UK), aplikasi meminta persetujuan sebelum iklan dipersonalisasi, dan kamu dapat mengubahnya kapan saja di <em>Pengaturan → Pengaturan Privasi Iklan</em>. Kamu juga dapat mereset atau menghapus ID Iklan di <em>Pengaturan Android → Privasi → Iklan</em>.</p>
+    <h2>3. Data Lokal di Perangkat Anda</h2>
+    <p>Paket soal buatan lokal, riwayat tryout offline, progres flashcard, dan media yang Anda impor disimpan dalam basis data SQLite lokal di perangkat Anda. Paket yang diunduh dari Bank Soal Publik atau Arsip Live disimpan di penyimpanan privat aplikasi (terkunci non-ekspor) untuk melindungi hak pembuat konten.</p>
+    <p>Saat Anda memilih file (gambar, audio, CSV, Excel, atau <code>.tryout.zip</code>), aplikasi hanya membaca file yang secara eksplisit Anda pilih melalui pemilih file sistem operasi.</p>
 
-    <h2>4. Izin aplikasi</h2>
+    <h2>4. Iklan (Google AdMob) &amp; Persetujuan Privasi (UMP)</h2>
+    <p>Pengguna paket Gratis melihat iklan banner, interstitial (hanya pada jeda alami, bukan di tengah pengerjaan soal), dan iklan berhadiah opsional dari <strong>Google AdMob</strong>. Pemrosesan data iklan tunduk pada <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a> dan <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cara Google menggunakan informasi dari aplikasi mitra</a>.</p>
+    <p><strong>Pilihan Anda:</strong> Di wilayah yang mewajibkannya (seperti EEA/UK), aplikasi menampilkan formulir persetujuan Google UMP sebelum menayangkan iklan terpersonalisasi. Anda dapat mengubah pilihan kapan saja melalui <em>Pengaturan → Pengaturan Privasi Iklan</em>, mereset Advertising ID di pengaturan Android, atau mengaktifkan langganan Bebas Iklan melalui Google Play.</p>
+
+    <h2>5. Pembayaran &amp; Google Play Billing</h2>
+    <p>Seluruh transaksi langganan digital pada perangkat Android diproses secara eksklusif oleh <strong>Google Play Billing</strong>. Server kami hanya menerima bukti pembelian (purchase token) untuk diverifikasi secara aman ke Google Play dan menyinkronkan status akses pada akun Anda.</p>
+
+    <h2>6. Izin Aplikasi &amp; Layanan Latar Depan (Foreground Services)</h2>
     <ul>
-      <li><strong>Internet &amp; status jaringan</strong> — hanya untuk memuat iklan. Semua fitur belajar berjalan tanpa internet.</li>
-      <li><strong>ID Iklan (AD_ID)</strong> — digunakan oleh SDK iklan Google.</li>
+      <li><strong>Internet &amp; Status Jaringan:</strong> Untuk mengakses Bank Soal Publik, koneksi WebSocket Live TryOut, Cloud Sync, autentikasi Google, verifikasi Google Play Billing, dan memuat iklan (bagi pengguna gratis).</li>
+      <li><strong>Advertising ID (<code>AD_ID</code>):</strong> Digunakan oleh Google AdMob SDK untuk penayangan iklan pengguna gratis.</li>
+      <li><strong>Layanan Latar Depan <code>mediaPlayback</code>:</strong> Aktif <em>hanya</em> saat rekaman audio soal Listening sedang diputar agar audio tidak terputus ketika layar terkunci, dan langsung berhenti saat audio selesai atau dijeda.</li>
+      <li><strong>Layanan Latar Depan <code>dataSync</code>:</strong> Aktif <em>hanya</em> selama sesi Live TryOut Serentak berlangsung agar timer dan pengiriman jawaban tetap sinkron saat aplikasi berada di latar belakang, dan langsung berhenti begitu ujian selesai.</li>
+      <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code>, Opsional):</strong> Menampilkan status pemutaran audio atau timer sesi ujian yang sedang berjalan.</li>
     </ul>
-    <p>Aplikasi <strong>tidak</strong> meminta izin lokasi presisi, kontak, kamera, mikrofon, atau SMS.</p>
+    <p>Self-TryOut <strong>tidak</strong> meminta izin kamera, mikrofon, kontak, SMS, log panggilan, atau lokasi presisi (GPS).</p>
 
-    <h2>5. Anak-anak</h2>
-    <p>Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun dan kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak.</p>
+    <h2>7. Keamanan &amp; Penyedia Infrastruktur</h2>
+    <ul>
+      <li>Seluruh komunikasi antara aplikasi dan server dienkripsi dalam transit menggunakan <strong>HTTPS/TLS</strong> dan WebSocket terenkripsi (<strong>WSS</strong>).</li>
+      <li>Paket soal Live TryOut dienkripsi dengan <strong>AES-256-GCM</strong> sebelum waktu mulai ujian.</li>
+      <li>Token autentikasi pada perangkat disimpan menggunakan penyimpanan aman sistem (Android Keystore / OS Credential Vault).</li>
+      <li>File media publik melalui verifikasi tipe biner (magic bytes), pembatasan ukuran, dan kuota harian, serta dapat disimpan pada infrastruktur penyimpanan objek terenkripsi (seperti Cloudflare R2) untuk keandalan layanan.</li>
+    </ul>
 
-    <h2>6. Berbagi data</h2>
-    <p>Kami tidak menjual atau membagikan data pribadimu. Satu-satunya pihak ketiga yang menerima data adalah Google (AdMob) seperti dijelaskan di atas.</p>
+    <h2>8. Retensi &amp; Penghapusan Akun / Data</h2>
+    <p>Kami menyimpan data akun Anda selama akun aktif. Anda berhak menghapus akun dan seluruh data cloud Anda secara permanen kapan saja:</p>
+    <ul>
+      <li><strong>Langsung di dalam aplikasi (Instan):</strong> Buka <em>Pengaturan → Akun &amp; Sinkronisasi → Hapus Akun Permanen</em>.</li>
+      <li><strong>Melalui Web / Email:</strong> Kunjungi halaman <a href="delete-account.html">Penghapusan Akun Self-TryOut</a> atau kirim email ke <a href="mailto:support@yukpay.com">support@yukpay.com</a>.</li>
+    </ul>
+    <p>Penghapusan akun akan menghapus profil Google, token sesi, data Cloud Sync pribadi, paket soal publik Anda beserta medianya, riwayat partisipasi Live TryOut, dan daftar blokir. Catatan transaksi Google Play Billing yang telah dianonimkan (tanpa nama atau email) dapat disimpan hingga 3 tahun khusus untuk kewajiban pajak, audit akuntansi, dan pencegahan penipuan.</p>
 
-    <h2>7. Hak &amp; penghapusan data</h2>
-    <p>Karena data belajarmu hanya ada di perangkatmu, kamu dapat menghapus semuanya kapan saja dengan menghapus data aplikasi atau meng-uninstall aplikasi. Untuk data yang dikumpulkan Google untuk iklan, gunakan pengaturan ID Iklan di perangkat atau <a href="https://myadcenter.google.com" target="_blank" rel="noopener">My Ad Center</a>.</p>
+    <h2>9. Privasi Anak-Anak</h2>
+    <p>Aplikasi ini tidak ditujukan bagi anak di bawah usia 13 tahun (atau usia persetujuan digital yang berlaku di yurisdiksi Anda). Kami tidak secara sadar mengumpulkan data pribadi dari anak-anak di bawah usia tersebut. Jika Anda orang tua/wali dan mengetahui anak Anda memberikan data pribadi, hubungi kami untuk penghapusan segera.</p>
 
-    <h2>8. Perubahan kebijakan</h2>
-    <p>Kami dapat memperbarui kebijakan ini sewaktu-waktu. Perubahan akan dipublikasikan di halaman ini dengan tanggal berlaku yang baru.</p>
-
-    <h2>9. Kontak</h2>
-    <p>Pertanyaan tentang privasi: <a href="mailto:support@yukpay.com">support@yukpay.com</a></p>
+    <h2>10. Perubahan Kebijakan &amp; Kontak</h2>
+    <p>Kami dapat memperbarui Kebijakan Privasi ini seiring pengembangan fitur atau perubahan regulasi. Tanggal berlaku terbaru akan selalu tercantum di bagian atas halaman ini.</p>
+    <p>Pertanyaan privasi atau permintaan hak data: <a href="mailto:support@yukpay.com">support@yukpay.com</a></p>
   </article>
 
   <!-- ========================= ENGLISH ========================= -->
   <article data-l="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="meta">App: Self-TryOut (com.yukpay.selftryout) · Effective: November 2, 2026</p>
+    <p class="meta">App: Self-TryOut (<code>com.yukpay.selftryout</code>) · Developer: yukpay.com · Effective: December 24, 2026</p>
 
-    <p>This policy explains how the <strong>Self-TryOut</strong> app ("the app", "we"), developed by yukpay.com, handles information when you use it.</p>
+    <p>This Privacy Policy explains how <strong>Self-TryOut</strong> ("the app", "we", "us") collects, uses, stores, and protects your information when you use the app on Android, Windows, and Linux, across both offline study features and optional online features (Public Question Bank, Realtime Live TryOut, Cross-Device Cloud Sync, and Google Play Subscriptions).</p>
 
-    <h2>1. Summary</h2>
+    <h2>1. Hybrid Mode Overview (Offline &amp; Cloud)</h2>
     <ul>
-      <li>Self-TryOut is an <strong>offline</strong> app. We do <strong>not</strong> ask for an account, name, email, or phone number.</li>
-      <li>All questions, answers, scores, flashcards, images and audio you create or import are <strong>stored only on your device</strong> and are never sent to our servers.</li>
-      <li>The app shows ads via <strong>Google AdMob</strong>, which may collect certain data as described below.</li>
+      <li><strong>Offline Guest Mode:</strong> You can use all core features — creating local exams, taking offline CBT simulations, and studying SRS flashcards — <strong>without creating an account or signing in</strong>. Local data stays strictly on your device.</li>
+      <li><strong>Online Mode (Optional Google Sign-In):</strong> If you choose to sign in with Google to use the Public Question Bank, join or host Realtime Live TryOuts, sync study workspaces (Cloud Sync), or sync subscriptions, we process your account and online activity data as described below.</li>
+      <li><strong>We never sell your personal data</strong> to third parties.</li>
     </ul>
 
-    <h2>2. Data stored on your device</h2>
-    <p>Your study data (exam packages, exam history, flashcard progress, media) is kept in the app's private storage on your device. We have no access to it. It is deleted if you uninstall the app or clear its data, so use <em>Backup All Data</em> to keep a copy.</p>
-    <p>When you pick a file (image, audio, CSV, Excel or .zip) or share an export, the app only accesses the file you explicitly select through the Android system file picker.</p>
+    <h2>2. Data We Collect &amp; Purposes</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Data Category</th><th>Specific Data</th><th>Purpose</th></tr>
+        <tr>
+          <td><strong>Account Info (Optional)</strong></td>
+          <td>Google user ID (<code>sub</code>), email address, display name, and public profile photo URL via Google Sign-In.</td>
+          <td>Authentication, displaying author/participant profiles in Public Bank and Live TryOuts, account moderation, and linking subscription entitlements.</td>
+        </tr>
+        <tr>
+          <td><strong>User-Generated Content (UGC)</strong></td>
+          <td>Exam questions, explanations, categories, tags, and uploaded images (JPG/PNG/WEBP) or audio files (MP3/M4A/OGG/AAC) that you explicitly publish to Public Bank or Live Rooms.</td>
+          <td>Validating media security/format/size restrictions, serving shared exams to the community, and content moderation.</td>
+        </tr>
+        <tr>
+          <td><strong>Live TryOut Activity</strong></td>
+          <td>Submitted answers, scores, rankings, completion times, per-question timings, and tab/app switch counts (<code>tab_switch_count</code>) during active live exams.</td>
+          <td>Automated grading, realtime leaderboards, post-exam results &amp; review archives, host analytics, and exam integrity monitoring.</td>
+        </tr>
+        <tr>
+          <td><strong>Personal Cloud Sync (Plus / Host Pro)</strong></td>
+          <td>Personal categories, locally authored exam packages and attached images/audio, completed offline attempt history, bookmarks, and SRS flashcard progress synced by subscribers.</td>
+          <td>Synchronizing personal study workspaces across your signed-in Android, Windows, and Linux devices.</td>
+        </tr>
+        <tr>
+          <td><strong>Purchases &amp; Subscriptions</strong></td>
+          <td>Product SKU, Google Play purchase token, order ID, renewal state, and expiry timestamps. We <strong>never</strong> receive or store credit card or bank account details.</td>
+          <td>Server-side verification via Google Play Developer API, activating Ad-Free / Plus / Host Pro entitlements, and processing Google Play RTDN renewal events.</td>
+        </tr>
+        <tr>
+          <td><strong>Moderation &amp; Safety</strong></td>
+          <td>Abuse reports (reason &amp; details), user block lists, and 24-hour media upload quota logs.</td>
+          <td>Community safety (automatic hiding after repeated unique reports), policy enforcement, and preventing spam or storage abuse.</td>
+        </tr>
+        <tr>
+          <td><strong>Advertising &amp; Diagnostics (Free Tier)</strong></td>
+          <td>Device Advertising ID, IP address / coarse region, device info, and ad interactions processed by Google AdMob.</td>
+          <td>Serving and measuring ads and preventing ad fraud (including rewarded ad verification) for free-tier users. Disabled when Ad-Free entitlements are active.</td>
+        </tr>
+        <tr>
+          <td><strong>Server Reliability Logs</strong></td>
+          <td>Technical error logs and API request reliability metrics (never sold to third parties).</td>
+          <td>Detecting outages, fixing bugs, and protecting servers from abuse.</td>
+        </tr>
+      </table>
+    </div>
 
-    <h2>3. Advertising (Google AdMob)</h2>
-    <p>To keep the app free, it displays banner and full-screen ads from Google AdMob. Google may collect and process:</p>
-    <table>
-      <tr><th>Data</th><th>Purpose</th></tr>
-      <tr><td>Device Advertising ID</td><td>Serving &amp; measuring ads, fraud prevention</td></tr>
-      <tr><td>IP address &amp; approximate location</td><td>Region-relevant ad delivery</td></tr>
-      <tr><td>Device information &amp; ad interactions</td><td>Ad analytics, diagnostics, fraud prevention</td></tr>
-    </table>
-    <p>This data is processed by Google under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a>. Data is transmitted encrypted (HTTPS).</p>
-    <p><strong>Your choices:</strong> Where required (e.g. EEA/UK), the app asks for consent before showing personalized ads, and you can change it anytime in <em>Settings → Ad Privacy Settings</em>. You can also reset or delete your Advertising ID in <em>Android Settings → Privacy → Ads</em>.</p>
+    <h2>3. Data Stored Locally on Your Device</h2>
+    <p>Local exam packages, offline test history, flashcard progress, and imported media are stored in a local SQLite database on your device. Shared exams downloaded from the Public Bank or Live Archives are stored in app-private storage (export-locked) to respect content creators.</p>
+    <p>When you import or pick files (images, audio, CSV, Excel, or <code>.tryout.zip</code>), the app only accesses the files you explicitly select through your operating system's file picker.</p>
 
-    <h2>4. App permissions</h2>
+    <h2>4. Advertising (Google AdMob) &amp; Consent (UMP)</h2>
+    <p>Free-tier users see anchored banners, natural break-point interstitials (never mid-exam), and opt-in rewarded ads served by <strong>Google AdMob</strong>. Ad processing is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a>.</p>
+    <p><strong>Your choices:</strong> Where required (e.g., EEA/UK), the app presents Google UMP consent choices before serving personalized ads. You can update consent anytime under <em>Settings → Ad Privacy Settings</em>, reset your Advertising ID in Android Settings, or upgrade to an Ad-Free subscription through Google Play.</p>
+
+    <h2>5. Payments &amp; Google Play Billing</h2>
+    <p>All digital subscriptions and purchases on Android are processed exclusively through <strong>Google Play Billing</strong>. Our backend receives only the purchase token required to verify entitlement status with Google Play.</p>
+
+    <h2>6. App Permissions &amp; Foreground Services</h2>
     <ul>
-      <li><strong>Internet &amp; network state</strong>: only to load ads. All study features work offline.</li>
-      <li><strong>Advertising ID (AD_ID)</strong>: used by the Google ads SDK.</li>
+      <li><strong>Internet &amp; Network State:</strong> Required for Public Bank, Live TryOut WebSockets, Cloud Sync, Google Sign-In, Play Billing verification, and free-tier ads.</li>
+      <li><strong>Advertising ID (<code>AD_ID</code>):</strong> Used by the Google AdMob SDK for free-tier ads.</li>
+      <li><strong>Foreground Service (<code>mediaPlayback</code>):</strong> Runs <em>only</em> while exam listening audio is actively playing so audio continues smoothly when the screen locks, stopping immediately when paused or completed.</li>
+      <li><strong>Foreground Service (<code>dataSync</code>):</strong> Runs <em>only</em> during an active Realtime Live TryOut session so answer syncing and timers remain reliable if briefly backgrounded, stopping immediately upon completion.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Optional):</strong> Displays ongoing audio playback or active exam session status.</li>
     </ul>
-    <p>The app does <strong>not</strong> request precise location, contacts, camera, microphone or SMS permissions.</p>
+    <p>Self-TryOut does <strong>not</strong> request camera, microphone, contacts, SMS, call logs, or precise GPS location permissions.</p>
 
-    <h2>5. Children</h2>
-    <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+    <h2>7. Security &amp; Infrastructure</h2>
+    <ul>
+      <li>All client-server traffic is encrypted in transit via <strong>HTTPS/TLS</strong> and encrypted WebSockets (<strong>WSS</strong>).</li>
+      <li>Live TryOut bundles are encrypted using <strong>AES-256-GCM</strong> until exam start time.</li>
+      <li>Authentication tokens are stored in OS-protected secure storage (Android Keystore / OS Credential Vault).</li>
+      <li>Public media uploads undergo strict magic-byte signature verification, file size limits, and daily quotas, and may be hosted on encrypted object storage infrastructure (such as Cloudflare R2) for reliability.</li>
+    </ul>
 
-    <h2>6. Data sharing</h2>
-    <p>We do not sell or share your personal data. The only third party receiving data is Google (AdMob) as described above.</p>
+    <h2>8. Retention &amp; Account / Data Deletion</h2>
+    <p>We retain cloud account data while your account remains active. You may permanently delete your account and associated cloud data at any time:</p>
+    <ul>
+      <li><strong>In-App (Instant):</strong> Open <em>Settings → Account &amp; Sync → Delete Account Permanently</em>.</li>
+      <li><strong>Web / Email Request:</strong> Visit our <a href="delete-account.html">Account Deletion page</a> or email <a href="mailto:support@yukpay.com">support@yukpay.com</a>.</li>
+    </ul>
+    <p>Account deletion permanently removes your Google profile record, session tokens, personal Cloud Sync backups, published public exams and media, Live TryOut participation records, and block lists. Anonymized Google Play transaction IDs (stripped of personal identifiers) may be retained for up to 3 years solely for tax compliance, accounting, and fraud prevention.</p>
 
-    <h2>7. Your rights &amp; data deletion</h2>
-    <p>Because your study data exists only on your device, you can delete all of it anytime by clearing the app's data or uninstalling it. For data Google collects for ads, use your device's Advertising ID settings or <a href="https://myadcenter.google.com" target="_blank" rel="noopener">My Ad Center</a>.</p>
+    <h2>9. Children's Privacy</h2>
+    <p>The app is not directed at children under 13 (or the applicable digital consent age in your jurisdiction), and we do not knowingly collect personal information from children. If you believe a child has submitted personal data, please contact us for prompt deletion.</p>
 
-    <h2>8. Changes</h2>
-    <p>We may update this policy from time to time. Changes will be posted on this page with a new effective date.</p>
-
-    <h2>9. Contact</h2>
-    <p>Privacy questions: <a href="mailto:support@yukpay.com">support@yukpay.com</a></p>
+    <h2>10. Policy Updates &amp; Contact</h2>
+    <p>We may update this Privacy Policy as features evolve or regulations change. The effective date at the top of this page reflects the latest revision.</p>
+    <p>Privacy questions or data requests: <a href="mailto:support@yukpay.com">support@yukpay.com</a></p>
   </article>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Self-TryOut · yukpay.com</span>
-    <span><a href="./">Beranda</a><a href="terms.html">Ketentuan</a><a href="mailto:support@yukpay.com">Kontak</a></span>
+    <span class="flinks">
+      <a href="./">Beranda</a>
+      <a href="terms.html">Ketentuan</a>
+      <a href="delete-account.html">Hapus Akun</a>
+      <a href="mailto:support@yukpay.com">Kontak</a>
+    </span>
   </div>
 </footer>
 <script>
