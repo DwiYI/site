@@ -55,7 +55,7 @@
         <p id="del-status-id" class="meta" style="margin:8px 0 0"></p>
       </div>
       <p style="margin:14px 0 0">
-        <a class="btn danger" href="https://api.selftryout.yukpay.com/delete-account" target="_blank" rel="noopener">Buka Portal Hapus Akun Mandiri</a>
+        <a class="btn danger" href="https://api-selftryout.yukpay.com/delete-account" target="_blank" rel="noopener">Buka Portal Hapus Akun Mandiri</a>
       </p>
     </div>
 
@@ -121,7 +121,7 @@
         <p id="del-status-en" class="meta" style="margin:8px 0 0"></p>
       </div>
       <p style="margin:14px 0 0">
-        <a class="btn danger" href="https://api.selftryout.yukpay.com/delete-account" target="_blank" rel="noopener">Open Self-Service Account Deletion Portal</a>
+        <a class="btn danger" href="https://api-selftryout.yukpay.com/delete-account" target="_blank" rel="noopener">Open Self-Service Account Deletion Portal</a>
       </p>
     </div>
 
@@ -182,7 +182,7 @@
 
   (function initSelfServiceWebDeletion() {
     const params = new URLSearchParams(location.search);
-    const apiBase = (params.get('api') || window.SELFTRYOUT_API_BASE || 'https://api.selftryout.yukpay.com').replace(/\/+$/, '');
+    const apiBase = (params.get('api') || window.SELFTRYOUT_API_BASE || 'https://api-selftryout.yukpay.com').replace(/\/+$/, '');
     const clientId = (params.get('client_id') || window.SELFTRYOUT_GOOGLE_CLIENT_ID || '685523682693-acf1gtih98f06vht442jsdtiqqrr58n8.apps.googleusercontent.com').trim();
     if (!clientId) return;
 
